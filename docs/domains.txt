@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-11-29 06:54 UTC
-# Domains: 7402
+# Updated: 2026-11-29 20:17 UTC
+# Domains: 7403
 
 0--foodwarez.da.ru
 0-0-0-0-0-0-0-0-0-0-0-0-0-0-0.top
@@ -5110,6 +5110,7 @@ analytics.algoepico.net
 analytics.amplitude.com
 analytics.bitrix.info
 analytics.cloudron.io
+analytics.csasecurityapp.com
 analytics.ext.go-tellm.com
 analytics.google.com
 analytics.htmedia.in
