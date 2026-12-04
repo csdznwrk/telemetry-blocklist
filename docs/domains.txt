@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-04 07:41 UTC
-# Domains: 7402
+# Updated: 2026-12-04 20:37 UTC
+# Domains: 7401
 
 0--foodwarez.da.ru
 0-0-0-0-0-0-0-0-0-0-0-0-0-0-0.top
@@ -6690,7 +6690,6 @@ thiefguardbd.com
 threatmetrix.com
 timedoctor.com
 tispy.net
-tls.telemetry.swe.quicinc.com
 tmsapi.com
 topzaloha.cz
 tr.appmia.com
