@@ -1,5 +1,5 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-08 17:59 UTC
+# Updated: 2026-12-09 03:37 UTC
 # Domains: 7401
 
 0--foodwarez.da.ru
