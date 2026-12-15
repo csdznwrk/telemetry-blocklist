@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-14 07:36 UTC
-# Domains: 7402
+# Updated: 2026-12-15 09:55 UTC
+# Domains: 7405
 
 0--foodwarez.da.ru
 0-0-0-0-0-0-0-0-0-0-0-0-0-0-0.top
@@ -7127,6 +7127,7 @@ zion-telemetry.api.cnn.io
 ||doppler-beacons.cbsivideo.com^
 ||dotmetrics.net^$third-party
 ||download.gameanalytics.com^
+||dsa-analytics.de^
 ||dynatrace-managed.com^
 ||e.crashlytics.com^
 ||easter-analytics.com^
@@ -7185,6 +7186,7 @@ zion-telemetry.api.cnn.io
 ||inaftracker.com^$third-party
 ||infinity-tracking.com^$third-party
 ||infinity-tracking.net^$third-party
+||ingest.statdive.com^$third-party
 ||insights-collector.newrelic.com^
 ||insitemetrics.com^$third-party
 ||instapagemetrics.com^$third-party
@@ -7231,6 +7233,7 @@ zion-telemetry.api.cnn.io
 ||metrics.selectel.ru^
 ||metrics.userguiding.com^
 ||metrics0.com^$third-party
+||metricsjs.link^
 ||metricskey.com^$third-party
 ||metricslinks.com^
 ||metricswave.com^$third-party
