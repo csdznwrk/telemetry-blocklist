@@ -1,5 +1,5 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-16 05:48 UTC
+# Updated: 2026-12-16 16:58 UTC
 # Domains: 7405
 
 0--foodwarez.da.ru
@@ -7332,7 +7332,7 @@ zion-telemetry.api.cnn.io
 ||telemetry.services.yofi.ai^
 ||telemetry.swe.quicinc.com^
 ||telemetry.tataritv.com^
-||telemetrydeck.com^
+||telemetrydeck.com^$third-party
 ||tpstelemetry.tencent.com^
 ||track.segmentstream.com^$third-party
 ||tracker-dot-optimeeze.appspot.com^
