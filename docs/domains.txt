@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-18 04:54 UTC
-# Domains: 7405
+# Updated: 2026-12-18 12:23 UTC
+# Domains: 7404
 
 0--foodwarez.da.ru
 0-0-0-0-0-0-0-0-0-0-0-0-0-0-0.top
@@ -5143,7 +5143,6 @@ analytics.trackview.net
 analytics.wyze.com
 analytics.xelondigital.com
 analytics.yahoo.com
-analyticsapi.happypancake.net
 and.info-taxi.info
 andmon.name
 android-api.umobix.com
