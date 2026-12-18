@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-18 12:23 UTC
-# Domains: 7404
+# Updated: 2026-12-18 21:47 UTC
+# Domains: 7405
 
 0--foodwarez.da.ru
 0-0-0-0-0-0-0-0-0-0-0-0-0-0-0.top
@@ -6702,6 +6702,7 @@ track.roku.com
 track.segmetrics.io
 tracker.bannerflow.com
 tracker.cdnbye.com
+tracker.clawodoo.com
 tracker.colatv88xb.cc
 tracker.icerocket.com
 tracker.metricool.com
