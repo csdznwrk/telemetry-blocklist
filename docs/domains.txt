@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-22 00:18 UTC
-# Domains: 7406
+# Updated: 2026-12-22 13:47 UTC
+# Domains: 7408
 
 0--foodwarez.da.ru
 0-0-0-0-0-0-0-0-0-0-0-0-0-0-0.top
@@ -7337,6 +7337,7 @@ zion-telemetry.api.cnn.io
 ||tpstelemetry.tencent.com^
 ||track.segmentstream.com^$third-party
 ||tracker-dot-optimeeze.appspot.com^
+||tracker-ec-force.com^
 ||tracker-rec.smart-bdash.com^
 ||tracker.adbinead.com^
 ||tracker.azet.sk^
@@ -7396,6 +7397,7 @@ zion-telemetry.api.cnn.io
 ||visitor-analytics.io^$third-party
 ||visitor-analytics.net^$third-party
 ||vtracker.net^$third-party
+||watson.telemetry.microsoft.com^
 ||webclicktracker.com^$third-party
 ||webleads-tracker.com^$third-party
 ||websdk.appsflyer.com^
