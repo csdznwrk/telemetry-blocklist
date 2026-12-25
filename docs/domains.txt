@@ -1,5 +1,5 @@
 # Mobile Telemetry Blocklist
-# Updated: 2026-12-25 05:31 UTC
+# Updated: 2026-12-25 13:27 UTC
 # Domains: 7408
 
 0--foodwarez.da.ru
@@ -5557,7 +5557,6 @@ cryptonotepool.com
 cs-repl.com
 cs.cobaltstrike.com
 currentware.com
-cushiondrum.com
 customer.io
 cvspharmacy.com
 cyberprotector.online
@@ -5756,6 +5755,7 @@ hoverspy.com
 hoverwatch.com
 hpapp.mywebsearch.com
 hs-analytics.net
+https://adguardteam.github.io/cname-trackers/data/trackers/ingenious-technologies.txt
 https://adguardteam.github.io/cname-trackers/data/trackers/lexisnexis-risk-solutions.txt
 hubstaff.com
 human.security
