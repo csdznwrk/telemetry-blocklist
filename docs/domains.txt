@@ -1,6 +1,6 @@
 # Mobile Telemetry Blocklist
-# Updated: 2027-01-01 19:41 UTC
-# Domains: 7409
+# Updated: 2027-01-02 05:42 UTC
+# Domains: 7414
 
 0--foodwarez.da.ru
 0-0-0-0-0-0-0-0-0-0-0-0-0-0-0.top
@@ -5248,6 +5248,7 @@ api.mixpanel.com
 api.mobilebackup.biz
 api.mobilespy.at
 api.mobilewalla.com
+api.monimaster.com
 api.monitask.com
 api.mspy.com
 api.mycellspy.com
@@ -5336,6 +5337,7 @@ app.launchdarkly.com
 app.link
 app.pendo.io
 app.posthog.com
+app.refog.com
 app.snoopza.com
 app.xdspy.app
 app.xyspy.com
@@ -5931,6 +5933,7 @@ maglook.eu
 marketing.transunion.com
 matheranalytics.com
 maxxspy.com
+mbws.monimaster.com
 mcloud-api.thd.cc
 medallia.com
 media-sync-a.copy9.com
@@ -6140,6 +6143,8 @@ otheve.beacon.qq.com
 otlp-gateway-prod-eu-west-0.grafana.net
 otlp-gateway-prod-us-east-0.grafana.net
 outlogic.io
+ovh1.refog.com
+ovh3.hw.cab
 ownseeking.com
 ownspy.com
 p2p.peer2profit.com
